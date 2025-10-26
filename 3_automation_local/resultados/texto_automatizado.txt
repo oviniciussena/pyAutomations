@@ -1,0 +1,6 @@
+Automao Local com PyAutoGUI
+Autor: Vincius Sena
+
+Este texto foi digitado automaticamente por um script Python,
+simulando o comportamento de um rob RPA.
+

@@ -1,0 +1,3 @@
+[2025-10-26 11:19:26.817601] Acessou: https://www.google.com/ - Título: Google
+[2025-10-26 15:19:25.652839] Acessou: https://www.google.com/ - Título: Google
+[2025-10-26 15:20:27.204584] Acessou: https://www.google.com/ - Título: Google
