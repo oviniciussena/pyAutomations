@@ -1,4 +1,4 @@
-# 🧠 Automações com Python - Vini Sena
+# Automações com Python
 
 Este repositório reúne **quatro projetos de automação com Python e Selenium**, focados em aprendizado e boas práticas de raspagem, manipulação de dados e geração de relatórios.
 
@@ -6,7 +6,7 @@ Cada projeto foi desenvolvido passo a passo para entender a lógica por trás do
 
 ---
 
-## 🚀 Estrutura dos projetos
+## Estrutura dos projetos
 
 | Projeto | Descrição | Tecnologias |
 |----------|------------|--------------|
@@ -17,7 +17,7 @@ Cada projeto foi desenvolvido passo a passo para entender a lógica por trás do
 
 ---
 
-## ⚙️ Requisitos
+## Requisitos
 
 - Python 3.10+
 - Google Chrome 141+
